@@ -1,4 +1,4 @@
-# 🥊 Project Mayhem
+# 🥊 GestionFlow
 
 This repository is part of **Project Mayhem**, a microservices-based task, issue, and event management platform inspired by real-time coordination systems like GitHub Projects and Jira, extended for **hackathons, events, and large on-ground teams**.
 
